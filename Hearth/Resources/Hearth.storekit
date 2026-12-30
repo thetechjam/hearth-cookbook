@@ -1,0 +1,135 @@
+{
+  "identifier" : "E4C9A1F0-8B72-4E2A-9D1C-5F3B7A2C8E14",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21500001",
+      "localizations" : [
+        {
+          "description" : "Unlock unlimited recipes, cookbook OCR scanning, smart grocery merging, and private iCloud sync.",
+          "displayName" : "Hearth Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "Hearth Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "19.99",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "6700000101",
+          "introductoryOffer" : {
+            "internalID" : "6700000201",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "Unlimited recipes, cookbook scanning, meal planning, and private iCloud sync billed annually.",
+              "displayName" : "Hearth Pro Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.hearthcookbook.pro.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Hearth Pro Annual",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "2.99",
+          "familyShareable" : true,
+          "groupNumber" : 2,
+          "internalID" : "6700000102",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited recipes, cookbook scanning, meal planning, and private iCloud sync billed monthly.",
+              "displayName" : "Hearth Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.hearthcookbook.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Hearth Pro Monthly",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

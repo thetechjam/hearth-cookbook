@@ -1,0 +1,62 @@
+name: iOS Build & Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    name: Build & Run Unit Tests (macOS)
+    runs-on: macos-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode & discover available iOS Simulator
+        id: sim
+        run: |
+          xcodebuild -version
+          UDID=$(python3 - <<'PY'
+          import json, re, subprocess, sys
+
+          raw = subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"], text=True)
+          data = json.loads(raw)
+          candidates = []
+          for runtime, devices in data.get("devices", {}).items():
+              m = re.search(r"iOS-(\d+)-(\d+)", runtime)
+              if not m:
+                  continue
+              ver = (int(m.group(1)), int(m.group(2)))
+              for d in devices:
+                  name = d.get("name", "")
+                  if d.get("isAvailable") and "iPhone" in name:
+                      # Prefer standard iPhone models (latest version first)
+                      candidates.append((ver, name, d["udid"]))
+          if not candidates:
+              sys.stderr.write("No available iPhone simulator found.\n")
+              sys.exit(1)
+          candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+          chosen = candidates[0]
+          print(f"Selected simulator: {chosen[1]} (iOS {chosen[0][0]}.{chosen[0][1]}, {chosen[2]})", file=sys.stderr)
+          print(chosen[2])
+          PY
+          )
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+
+      - name: Build and run HearthTests
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Hearth.xcodeproj \
+            -scheme Hearth \
+            -destination "platform=iOS Simulator,id=${{ steps.sim.outputs.udid }}" \
+            -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build test

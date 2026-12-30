@@ -1,0 +1,896 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C55E45882E50B99F21251A7D /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 533C61CF486CC77FB0D8C551 /* AppConfig.swift */; };
+		3ED264080C202650E26FB80C /* HearthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CA0E12CE54508A69AD78420 /* HearthApp.swift */; };
+		426BD9A45741837AEAC73404 /* ModelContainerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCFFCBBAEDDE7B8C55B73382 /* ModelContainerFactory.swift */; };
+		82DFADA1CA2413B3EDAA5B0D /* SampleDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6DB5E44E995DA7D2392B2B0 /* SampleDataSeeder.swift */; };
+		D4BE1DA4717632DC37120888 /* CookbookOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9BC34FAFE6896B6F309FF1A /* CookbookOCRService.swift */; };
+		045C5B302BAE23EC2D46ABFA /* GroceryClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5855FF2A47D582C8198550D /* GroceryClassifier.swift */; };
+		42B1BDB6A0C0AE48FA52348C /* IngredientParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54B8922E2DA84444E7767D7F /* IngredientParser.swift */; };
+		B96D6491BEED5CCDA09C5643 /* RecipeBackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332C6233FC40BC8F75925562 /* RecipeBackupService.swift */; };
+		94D3594DE5F8EF854B8483AF /* RecipeTextParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82E646BA7D0D95E7C313347A /* RecipeTextParser.swift */; };
+		2C2D078282B11B84272DB094 /* StepTimerExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2711BBC68EFDBB1CC090928A /* StepTimerExtractor.swift */; };
+		44AC4E77A507AAE07B3B17D7 /* WebRecipeImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E13418154F633612F67BBB7 /* WebRecipeImporter.swift */; };
+		16D9576AC2D40078D3B05BA7 /* EditorialComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A355706AA6F5B39938EA8799 /* EditorialComponents.swift */; };
+		10FDF0A6E0AE256A1A45058D /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0097B621F5DB5E46D9D2268 /* Theme.swift */; };
+		63FDF1494B83B0471A2F349B /* DomainEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08207F3B09016434971441E0 /* DomainEnums.swift */; };
+		BBF883632C352F91E61F2B90 /* GroceryItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F5608B9ECD61B39502979CE /* GroceryItem.swift */; };
+		7F3A55A7036B354A3AF33DF0 /* IngredientItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45BF5C979ECBEA09806DC1F /* IngredientItem.swift */; };
+		B75B9B1066ADFED9E712AA59 /* MealPlanEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0265926FE09C2F598AC2B1A /* MealPlanEntry.swift */; };
+		E8AE3903DD51A941BF2F55B7 /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = D507888DC1F4284CC71F39CC /* Recipe.swift */; };
+		FA1CAB0B741278EEC234F12C /* RecipeStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2958E16F3A67C4E8C08267 /* RecipeStep.swift */; };
+		20695C181AC73E5DB72846A5 /* CookingTimerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 270086B240C4F044D25F709C /* CookingTimerManager.swift */; };
+		773589AB81F2BFEC08140A5C /* ShareQueueBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54360F7349454E5B528F4DD1 /* ShareQueueBridge.swift */; };
+		C1E7334C5F6AC549061F2030 /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58DD337640969A639A288A70 /* SubscriptionManager.swift */; };
+		EFEBB1FE6CCA89F7757365EF /* ActiveTimersBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1349B49CD2F47ABDBA473572 /* ActiveTimersBar.swift */; };
+		DA08078BC2662AEFB962E863 /* CookingIngredientsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1C8BA61285E146AC286AB1 /* CookingIngredientsSheet.swift */; };
+		31E189F523B226E97EBAB907 /* CookingModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD528B4199D29E4DA89CA7AD /* CookingModeView.swift */; };
+		E3ECAD4FA7C4C922D192B933 /* GroceryAddFromRecipeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B56C2A32352C61524FCE3DE /* GroceryAddFromRecipeSheet.swift */; };
+		FDE3F6D9A3D42956949AA9DD /* GroceryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51BFDB993AFABA226298957 /* GroceryListView.swift */; };
+		2B3DDA6611D8A7C7D6189DFF /* CookbookScannerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9268FBEE893D8E3E36BBE0CC /* CookbookScannerSheet.swift */; };
+		B53DA035B9D0791254B2963E /* DocumentScannerRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A5663C7D6EBCEF47CFCCA00 /* DocumentScannerRepresentable.swift */; };
+		804D5D816A651AB609E5144D /* PasteTextImportSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB33FCFC690006AF175696D /* PasteTextImportSheet.swift */; };
+		91E0AAA05F1A04CAA34D8705 /* URLImportSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBB95DA1F18B278B4F98EA28 /* URLImportSheet.swift */; };
+		0E006FC81E5786956759B785 /* MealPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 934120573A994A3D35681529 /* MealPlanView.swift */; };
+		71E4613EFE7B8289CF62CDA0 /* RecipePickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D34B41FBE2FA4AC071525AF /* RecipePickerSheet.swift */; };
+		616BF8E51B51F02398794C74 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA3B918137BDCD32D3E72F7F /* PaywallView.swift */; };
+		82B5CF9FDF57137070E9D449 /* RecipeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EA5116CC94F055EF3639051 /* RecipeCardView.swift */; };
+		249326A93293149D9BCDE0C7 /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7434806FDA5AE7D87C00FF /* RecipeDetailView.swift */; };
+		032E536F265F7150853A3A4D /* RecipeEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DC6CFF5FC0353DA2B6BACB3 /* RecipeEditorView.swift */; };
+		3AB81DAB43A1540AB127E2D4 /* RecipeListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F833D8ABA74C9264C76CF8D0 /* RecipeListView.swift */; };
+		30B9AECFA61785FC7B06887C /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01C7BDA448AF5A9BC393305F /* RootTabView.swift */; };
+		76757D85F0635DF46096BB12 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4BEED4CD067B84E5CE752E5 /* SettingsView.swift */; };
+		333E54FABB93762D0301D693 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B7A39F42D9C8D46C7AC03B1 /* Assets.xcassets */; };
+		FCCF7E2A7B66E2F0039A3B89 /* Hearth.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 2CC29BCAA4741B9ABA3E7B60 /* Hearth.storekit */; };
+		9522129E8DFD7A4C157C9415 /* HearthShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D4937119CBCA2679E3043D52 /* HearthShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DD760B5F6BF4E3129C0079F1 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E465D62124C45AF68964C2 /* ShareViewController.swift */; };
+		3ECA4B848B6D8DB8ECAB5053 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 533C61CF486CC77FB0D8C551 /* AppConfig.swift */; };
+		CB50798B7DF848A080609678 /* ShareQueueBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54360F7349454E5B528F4DD1 /* ShareQueueBridge.swift */; };
+		CC940B26FF5D677FCF2D68CB /* GroceryClassifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EB20A0C6F5F680359C42B6B /* GroceryClassifierTests.swift */; };
+		C0BC972D3B07E503D27120E1 /* IngredientParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A5B81FC9BA5400447A0A53 /* IngredientParserTests.swift */; };
+		44C2CF6A5A1D02B282A0429A /* RecipeTextParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC33C62BC0F7296A230E761 /* RecipeTextParserTests.swift */; };
+		22B9931E03EB6BB2F6650143 /* StepTimerExtractorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88BF93EFCA06443C8AF81003 /* StepTimerExtractorTests.swift */; };
+		3FF4B48FA51D80E563581141 /* WebRecipeImporterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6F6BF90695FB59BDCBF01FA /* WebRecipeImporterTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7CFF25B4E662B435D7B66F7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CF375E88AF72876117CFF06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6928A765492DBC7476C80B86;
+			remoteInfo = HearthShareExtension;
+		};
+		A1244C969BF9E0DB91F462E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CF375E88AF72876117CFF06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 80981B5065FC606647BD00FD;
+			remoteInfo = Hearth;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		642780E951B012F4457E7268 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9522129E8DFD7A4C157C9415 /* HearthShareExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		533C61CF486CC77FB0D8C551 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		7CA0E12CE54508A69AD78420 /* HearthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthApp.swift; sourceTree = "<group>"; };
+		FCFFCBBAEDDE7B8C55B73382 /* ModelContainerFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelContainerFactory.swift; sourceTree = "<group>"; };
+		C6DB5E44E995DA7D2392B2B0 /* SampleDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataSeeder.swift; sourceTree = "<group>"; };
+		B9BC34FAFE6896B6F309FF1A /* CookbookOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookbookOCRService.swift; sourceTree = "<group>"; };
+		A5855FF2A47D582C8198550D /* GroceryClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryClassifier.swift; sourceTree = "<group>"; };
+		54B8922E2DA84444E7767D7F /* IngredientParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientParser.swift; sourceTree = "<group>"; };
+		332C6233FC40BC8F75925562 /* RecipeBackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeBackupService.swift; sourceTree = "<group>"; };
+		82E646BA7D0D95E7C313347A /* RecipeTextParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeTextParser.swift; sourceTree = "<group>"; };
+		2711BBC68EFDBB1CC090928A /* StepTimerExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepTimerExtractor.swift; sourceTree = "<group>"; };
+		7E13418154F633612F67BBB7 /* WebRecipeImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRecipeImporter.swift; sourceTree = "<group>"; };
+		A355706AA6F5B39938EA8799 /* EditorialComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorialComponents.swift; sourceTree = "<group>"; };
+		C0097B621F5DB5E46D9D2268 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		08207F3B09016434971441E0 /* DomainEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainEnums.swift; sourceTree = "<group>"; };
+		7F5608B9ECD61B39502979CE /* GroceryItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryItem.swift; sourceTree = "<group>"; };
+		D45BF5C979ECBEA09806DC1F /* IngredientItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientItem.swift; sourceTree = "<group>"; };
+		B0265926FE09C2F598AC2B1A /* MealPlanEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanEntry.swift; sourceTree = "<group>"; };
+		D507888DC1F4284CC71F39CC /* Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		9A2958E16F3A67C4E8C08267 /* RecipeStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeStep.swift; sourceTree = "<group>"; };
+		8B7A39F42D9C8D46C7AC03B1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8FEB38206CB885F55BCC5C53 /* Hearth.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Hearth.entitlements; sourceTree = "<group>"; };
+		2CC29BCAA4741B9ABA3E7B60 /* Hearth.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Hearth.storekit; sourceTree = "<group>"; };
+		BD7CE9C7FCD436F1552B622E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		270086B240C4F044D25F709C /* CookingTimerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookingTimerManager.swift; sourceTree = "<group>"; };
+		54360F7349454E5B528F4DD1 /* ShareQueueBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareQueueBridge.swift; sourceTree = "<group>"; };
+		58DD337640969A639A288A70 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
+		1349B49CD2F47ABDBA473572 /* ActiveTimersBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveTimersBar.swift; sourceTree = "<group>"; };
+		ED1C8BA61285E146AC286AB1 /* CookingIngredientsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookingIngredientsSheet.swift; sourceTree = "<group>"; };
+		DD528B4199D29E4DA89CA7AD /* CookingModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookingModeView.swift; sourceTree = "<group>"; };
+		0B56C2A32352C61524FCE3DE /* GroceryAddFromRecipeSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryAddFromRecipeSheet.swift; sourceTree = "<group>"; };
+		D51BFDB993AFABA226298957 /* GroceryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryListView.swift; sourceTree = "<group>"; };
+		9268FBEE893D8E3E36BBE0CC /* CookbookScannerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookbookScannerSheet.swift; sourceTree = "<group>"; };
+		6A5663C7D6EBCEF47CFCCA00 /* DocumentScannerRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentScannerRepresentable.swift; sourceTree = "<group>"; };
+		6FB33FCFC690006AF175696D /* PasteTextImportSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteTextImportSheet.swift; sourceTree = "<group>"; };
+		DBB95DA1F18B278B4F98EA28 /* URLImportSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLImportSheet.swift; sourceTree = "<group>"; };
+		934120573A994A3D35681529 /* MealPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanView.swift; sourceTree = "<group>"; };
+		2D34B41FBE2FA4AC071525AF /* RecipePickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipePickerSheet.swift; sourceTree = "<group>"; };
+		FA3B918137BDCD32D3E72F7F /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		1EA5116CC94F055EF3639051 /* RecipeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeCardView.swift; sourceTree = "<group>"; };
+		5C7434806FDA5AE7D87C00FF /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		0DC6CFF5FC0353DA2B6BACB3 /* RecipeEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeEditorView.swift; sourceTree = "<group>"; };
+		F833D8ABA74C9264C76CF8D0 /* RecipeListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeListView.swift; sourceTree = "<group>"; };
+		E4BEED4CD067B84E5CE752E5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		01C7BDA448AF5A9BC393305F /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		352D52802580726820A46B37 /* HearthShareExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HearthShareExtension.entitlements; sourceTree = "<group>"; };
+		3F4FD053D80EE1B688D90146 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		53E465D62124C45AF68964C2 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		4EB20A0C6F5F680359C42B6B /* GroceryClassifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryClassifierTests.swift; sourceTree = "<group>"; };
+		61A5B81FC9BA5400447A0A53 /* IngredientParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientParserTests.swift; sourceTree = "<group>"; };
+		5EC33C62BC0F7296A230E761 /* RecipeTextParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeTextParserTests.swift; sourceTree = "<group>"; };
+		88BF93EFCA06443C8AF81003 /* StepTimerExtractorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepTimerExtractorTests.swift; sourceTree = "<group>"; };
+		F6F6BF90695FB59BDCBF01FA /* WebRecipeImporterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRecipeImporterTests.swift; sourceTree = "<group>"; };
+		0C0FBF953B7F91083D79801E /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text; path = project.yml; sourceTree = "<group>"; };
+		BB14365D8B1EF18367DEC83B /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		2EB5EF1907D9F00D42151906 /* APP_STORE_CHECKLIST.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = APP_STORE_CHECKLIST.md; sourceTree = "<group>"; };
+		C5A91C37558D938CB7B6AB76 /* Hearth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hearth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4937119CBCA2679E3043D52 /* HearthShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HearthShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD909011CB1BAF6DAAD3961E /* HearthTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HearthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		09827A4FBA2AAB22BCC6B782 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA54D9641A392F9692F50CD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		79FD7EDB471EA163CD3E0D99 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		830561B93685CE1E1BB31DAF /* App */ = {
+			isa = PBXGroup;
+			children = (
+				533C61CF486CC77FB0D8C551 /* AppConfig.swift */,
+				7CA0E12CE54508A69AD78420 /* HearthApp.swift */,
+				FCFFCBBAEDDE7B8C55B73382 /* ModelContainerFactory.swift */,
+				C6DB5E44E995DA7D2392B2B0 /* SampleDataSeeder.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8E746DCFDAA2772953F09F58 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B9BC34FAFE6896B6F309FF1A /* CookbookOCRService.swift */,
+				A5855FF2A47D582C8198550D /* GroceryClassifier.swift */,
+				54B8922E2DA84444E7767D7F /* IngredientParser.swift */,
+				332C6233FC40BC8F75925562 /* RecipeBackupService.swift */,
+				82E646BA7D0D95E7C313347A /* RecipeTextParser.swift */,
+				2711BBC68EFDBB1CC090928A /* StepTimerExtractor.swift */,
+				7E13418154F633612F67BBB7 /* WebRecipeImporter.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		35AA51606CECFAC5154F5904 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				A355706AA6F5B39938EA8799 /* EditorialComponents.swift */,
+				C0097B621F5DB5E46D9D2268 /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		83BCD27230096295C40E9A5D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				08207F3B09016434971441E0 /* DomainEnums.swift */,
+				7F5608B9ECD61B39502979CE /* GroceryItem.swift */,
+				D45BF5C979ECBEA09806DC1F /* IngredientItem.swift */,
+				B0265926FE09C2F598AC2B1A /* MealPlanEntry.swift */,
+				D507888DC1F4284CC71F39CC /* Recipe.swift */,
+				9A2958E16F3A67C4E8C08267 /* RecipeStep.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		47C7C0A835BF445EA2363828 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8B7A39F42D9C8D46C7AC03B1 /* Assets.xcassets */,
+				8FEB38206CB885F55BCC5C53 /* Hearth.entitlements */,
+				2CC29BCAA4741B9ABA3E7B60 /* Hearth.storekit */,
+				BD7CE9C7FCD436F1552B622E /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		67816BD75119F3170C5394FE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				270086B240C4F044D25F709C /* CookingTimerManager.swift */,
+				54360F7349454E5B528F4DD1 /* ShareQueueBridge.swift */,
+				58DD337640969A639A288A70 /* SubscriptionManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		49C6DB91B0ADB292B38A5D96 /* CookingMode */ = {
+			isa = PBXGroup;
+			children = (
+				1349B49CD2F47ABDBA473572 /* ActiveTimersBar.swift */,
+				ED1C8BA61285E146AC286AB1 /* CookingIngredientsSheet.swift */,
+				DD528B4199D29E4DA89CA7AD /* CookingModeView.swift */,
+			);
+			path = CookingMode;
+			sourceTree = "<group>";
+		};
+		DE38DEE85542598B3450A04C /* Groceries */ = {
+			isa = PBXGroup;
+			children = (
+				0B56C2A32352C61524FCE3DE /* GroceryAddFromRecipeSheet.swift */,
+				D51BFDB993AFABA226298957 /* GroceryListView.swift */,
+			);
+			path = Groceries;
+			sourceTree = "<group>";
+		};
+		04C5051AD5B7D1E9C6FA3813 /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				9268FBEE893D8E3E36BBE0CC /* CookbookScannerSheet.swift */,
+				6A5663C7D6EBCEF47CFCCA00 /* DocumentScannerRepresentable.swift */,
+				6FB33FCFC690006AF175696D /* PasteTextImportSheet.swift */,
+				DBB95DA1F18B278B4F98EA28 /* URLImportSheet.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+		BA9783131247C2166332BDDC /* MealPlan */ = {
+			isa = PBXGroup;
+			children = (
+				934120573A994A3D35681529 /* MealPlanView.swift */,
+				2D34B41FBE2FA4AC071525AF /* RecipePickerSheet.swift */,
+			);
+			path = MealPlan;
+			sourceTree = "<group>";
+		};
+		55121A173377FDA606B4185D /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				FA3B918137BDCD32D3E72F7F /* PaywallView.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		3D019A49D9270966D9D22170 /* Recipes */ = {
+			isa = PBXGroup;
+			children = (
+				1EA5116CC94F055EF3639051 /* RecipeCardView.swift */,
+				5C7434806FDA5AE7D87C00FF /* RecipeDetailView.swift */,
+				0DC6CFF5FC0353DA2B6BACB3 /* RecipeEditorView.swift */,
+				F833D8ABA74C9264C76CF8D0 /* RecipeListView.swift */,
+			);
+			path = Recipes;
+			sourceTree = "<group>";
+		};
+		C35A8C0ABA5E9F4562323E4A /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E4BEED4CD067B84E5CE752E5 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		34FCC78BEA9E75C9ED984036 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				49C6DB91B0ADB292B38A5D96 /* CookingMode */,
+				DE38DEE85542598B3450A04C /* Groceries */,
+				04C5051AD5B7D1E9C6FA3813 /* Import */,
+				BA9783131247C2166332BDDC /* MealPlan */,
+				55121A173377FDA606B4185D /* Paywall */,
+				3D019A49D9270966D9D22170 /* Recipes */,
+				C35A8C0ABA5E9F4562323E4A /* Settings */,
+				01C7BDA448AF5A9BC393305F /* RootTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		477D15F006CB4DA20DCF4426 /* Hearth */ = {
+			isa = PBXGroup;
+			children = (
+				830561B93685CE1E1BB31DAF /* App */,
+				8E746DCFDAA2772953F09F58 /* Core */,
+				35AA51606CECFAC5154F5904 /* DesignSystem */,
+				83BCD27230096295C40E9A5D /* Models */,
+				47C7C0A835BF445EA2363828 /* Resources */,
+				67816BD75119F3170C5394FE /* Services */,
+				34FCC78BEA9E75C9ED984036 /* Views */,
+			);
+			path = Hearth;
+			sourceTree = "<group>";
+		};
+		007A56F6EA1EABED009DC4DE /* HearthShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				352D52802580726820A46B37 /* HearthShareExtension.entitlements */,
+				3F4FD053D80EE1B688D90146 /* Info.plist */,
+				53E465D62124C45AF68964C2 /* ShareViewController.swift */,
+			);
+			path = HearthShareExtension;
+			sourceTree = "<group>";
+		};
+		CACB6A4C22AF7D4BF6E3A593 /* HearthTests */ = {
+			isa = PBXGroup;
+			children = (
+				4EB20A0C6F5F680359C42B6B /* GroceryClassifierTests.swift */,
+				61A5B81FC9BA5400447A0A53 /* IngredientParserTests.swift */,
+				5EC33C62BC0F7296A230E761 /* RecipeTextParserTests.swift */,
+				88BF93EFCA06443C8AF81003 /* StepTimerExtractorTests.swift */,
+				F6F6BF90695FB59BDCBF01FA /* WebRecipeImporterTests.swift */,
+			);
+			path = HearthTests;
+			sourceTree = "<group>";
+		};
+		02FE457E4607AEB196836203 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C5A91C37558D938CB7B6AB76 /* Hearth.app */,
+				D4937119CBCA2679E3043D52 /* HearthShareExtension.appex */,
+				DD909011CB1BAF6DAAD3961E /* HearthTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F5E30D54A4ED8AADE50A3B20 = {
+			isa = PBXGroup;
+			children = (
+				477D15F006CB4DA20DCF4426 /* Hearth */,
+				007A56F6EA1EABED009DC4DE /* HearthShareExtension */,
+				CACB6A4C22AF7D4BF6E3A593 /* HearthTests */,
+				0C0FBF953B7F91083D79801E /* project.yml */,
+				BB14365D8B1EF18367DEC83B /* README.md */,
+				2EB5EF1907D9F00D42151906 /* APP_STORE_CHECKLIST.md */,
+				02FE457E4607AEB196836203 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		80981B5065FC606647BD00FD /* Hearth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1C1A9A2F058098A065F54BC /* Build configuration list for PBXNativeTarget "Hearth" */;
+			buildPhases = (
+				0B7A830955C3722CD5CFE679 /* Sources */,
+				09827A4FBA2AAB22BCC6B782 /* Frameworks */,
+				B7260C38672975E3E882777D /* Resources */,
+				642780E951B012F4457E7268 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C6386A4B94CE58342032D84 /* PBXTargetDependency */,
+			);
+			name = Hearth;
+			productName = Hearth;
+			productReference = C5A91C37558D938CB7B6AB76 /* Hearth.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6928A765492DBC7476C80B86 /* HearthShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1745A73A94DC0CE1258AEF98 /* Build configuration list for PBXNativeTarget "HearthShareExtension" */;
+			buildPhases = (
+				56348994567C5A1CC195316E /* Sources */,
+				CA54D9641A392F9692F50CD0 /* Frameworks */,
+				BBD282F2BA58A15A2ABF281E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HearthShareExtension;
+			productName = HearthShareExtension;
+			productReference = D4937119CBCA2679E3043D52 /* HearthShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E37F0653C79756E75E40ED63 /* HearthTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 129772A3175D3C52572B990B /* Build configuration list for PBXNativeTarget "HearthTests" */;
+			buildPhases = (
+				738684D7A5B44B6500D4A683 /* Sources */,
+				79FD7EDB471EA163CD3E0D99 /* Frameworks */,
+				7D9CFD6F8725E0175273BC20 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				582EB651FBF58A56D67BDF6B /* PBXTargetDependency */,
+			);
+			name = HearthTests;
+			productName = HearthTests;
+			productReference = DD909011CB1BAF6DAAD3961E /* HearthTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9CF375E88AF72876117CFF06 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					80981B5065FC606647BD00FD = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					6928A765492DBC7476C80B86 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					E37F0653C79756E75E40ED63 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 80981B5065FC606647BD00FD;
+					};
+				};
+			};
+			buildConfigurationList = 2CEED1D73429361AD5FA0D17 /* Build configuration list for PBXProject "Hearth" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F5E30D54A4ED8AADE50A3B20;
+			productRefGroup = 02FE457E4607AEB196836203 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				80981B5065FC606647BD00FD /* Hearth */,
+				6928A765492DBC7476C80B86 /* HearthShareExtension */,
+				E37F0653C79756E75E40ED63 /* HearthTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B7260C38672975E3E882777D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				333E54FABB93762D0301D693 /* Assets.xcassets in Resources */,
+				FCCF7E2A7B66E2F0039A3B89 /* Hearth.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBD282F2BA58A15A2ABF281E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D9CFD6F8725E0175273BC20 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0B7A830955C3722CD5CFE679 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C55E45882E50B99F21251A7D /* AppConfig.swift in Sources */,
+				3ED264080C202650E26FB80C /* HearthApp.swift in Sources */,
+				426BD9A45741837AEAC73404 /* ModelContainerFactory.swift in Sources */,
+				82DFADA1CA2413B3EDAA5B0D /* SampleDataSeeder.swift in Sources */,
+				D4BE1DA4717632DC37120888 /* CookbookOCRService.swift in Sources */,
+				045C5B302BAE23EC2D46ABFA /* GroceryClassifier.swift in Sources */,
+				42B1BDB6A0C0AE48FA52348C /* IngredientParser.swift in Sources */,
+				B96D6491BEED5CCDA09C5643 /* RecipeBackupService.swift in Sources */,
+				94D3594DE5F8EF854B8483AF /* RecipeTextParser.swift in Sources */,
+				2C2D078282B11B84272DB094 /* StepTimerExtractor.swift in Sources */,
+				44AC4E77A507AAE07B3B17D7 /* WebRecipeImporter.swift in Sources */,
+				16D9576AC2D40078D3B05BA7 /* EditorialComponents.swift in Sources */,
+				10FDF0A6E0AE256A1A45058D /* Theme.swift in Sources */,
+				63FDF1494B83B0471A2F349B /* DomainEnums.swift in Sources */,
+				BBF883632C352F91E61F2B90 /* GroceryItem.swift in Sources */,
+				7F3A55A7036B354A3AF33DF0 /* IngredientItem.swift in Sources */,
+				B75B9B1066ADFED9E712AA59 /* MealPlanEntry.swift in Sources */,
+				E8AE3903DD51A941BF2F55B7 /* Recipe.swift in Sources */,
+				FA1CAB0B741278EEC234F12C /* RecipeStep.swift in Sources */,
+				20695C181AC73E5DB72846A5 /* CookingTimerManager.swift in Sources */,
+				773589AB81F2BFEC08140A5C /* ShareQueueBridge.swift in Sources */,
+				C1E7334C5F6AC549061F2030 /* SubscriptionManager.swift in Sources */,
+				EFEBB1FE6CCA89F7757365EF /* ActiveTimersBar.swift in Sources */,
+				DA08078BC2662AEFB962E863 /* CookingIngredientsSheet.swift in Sources */,
+				31E189F523B226E97EBAB907 /* CookingModeView.swift in Sources */,
+				E3ECAD4FA7C4C922D192B933 /* GroceryAddFromRecipeSheet.swift in Sources */,
+				FDE3F6D9A3D42956949AA9DD /* GroceryListView.swift in Sources */,
+				2B3DDA6611D8A7C7D6189DFF /* CookbookScannerSheet.swift in Sources */,
+				B53DA035B9D0791254B2963E /* DocumentScannerRepresentable.swift in Sources */,
+				804D5D816A651AB609E5144D /* PasteTextImportSheet.swift in Sources */,
+				91E0AAA05F1A04CAA34D8705 /* URLImportSheet.swift in Sources */,
+				0E006FC81E5786956759B785 /* MealPlanView.swift in Sources */,
+				71E4613EFE7B8289CF62CDA0 /* RecipePickerSheet.swift in Sources */,
+				616BF8E51B51F02398794C74 /* PaywallView.swift in Sources */,
+				82B5CF9FDF57137070E9D449 /* RecipeCardView.swift in Sources */,
+				249326A93293149D9BCDE0C7 /* RecipeDetailView.swift in Sources */,
+				032E536F265F7150853A3A4D /* RecipeEditorView.swift in Sources */,
+				3AB81DAB43A1540AB127E2D4 /* RecipeListView.swift in Sources */,
+				30B9AECFA61785FC7B06887C /* RootTabView.swift in Sources */,
+				76757D85F0635DF46096BB12 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56348994567C5A1CC195316E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD760B5F6BF4E3129C0079F1 /* ShareViewController.swift in Sources */,
+				3ECA4B848B6D8DB8ECAB5053 /* AppConfig.swift in Sources */,
+				CB50798B7DF848A080609678 /* ShareQueueBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		738684D7A5B44B6500D4A683 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC940B26FF5D677FCF2D68CB /* GroceryClassifierTests.swift in Sources */,
+				C0BC972D3B07E503D27120E1 /* IngredientParserTests.swift in Sources */,
+				44C2CF6A5A1D02B282A0429A /* RecipeTextParserTests.swift in Sources */,
+				22B9931E03EB6BB2F6650143 /* StepTimerExtractorTests.swift in Sources */,
+				3FF4B48FA51D80E563581141 /* WebRecipeImporterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C6386A4B94CE58342032D84 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6928A765492DBC7476C80B86 /* HearthShareExtension */;
+			targetProxy = 7CFF25B4E662B435D7B66F7F /* PBXContainerItemProxy */;
+		};
+		582EB651FBF58A56D67BDF6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 80981B5065FC606647BD00FD /* Hearth */;
+			targetProxy = A1244C969BF9E0DB91F462E8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5B5D1AD7711B56AA8D0DD6C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FDD866BD4FD396401701BD45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		790498123FE59A1FF9A98D48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Hearth/Resources/Hearth.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Hearth/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearthcookbook.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E9709B4E538D97608C17C6E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Hearth/Resources/Hearth.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Hearth/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearthcookbook.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AE0B9B2723A8C0A09A16308F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = HearthShareExtension/HearthShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HearthShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearthcookbook.app.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AE86CCCC99F55B13755BB229 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = HearthShareExtension/HearthShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HearthShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearthcookbook.app.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5160A15C9222CBB5FD2F8550 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearthcookbook.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hearth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hearth";
+			};
+			name = Debug;
+		};
+		ABD8BE854E3444BF73FC28DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearthcookbook.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hearth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hearth";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CEED1D73429361AD5FA0D17 /* Build configuration list for PBXProject "Hearth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B5D1AD7711B56AA8D0DD6C9 /* Debug */,
+				FDD866BD4FD396401701BD45 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B1C1A9A2F058098A065F54BC /* Build configuration list for PBXNativeTarget "Hearth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				790498123FE59A1FF9A98D48 /* Debug */,
+				E9709B4E538D97608C17C6E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1745A73A94DC0CE1258AEF98 /* Build configuration list for PBXNativeTarget "HearthShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE0B9B2723A8C0A09A16308F /* Debug */,
+				AE86CCCC99F55B13755BB229 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		129772A3175D3C52572B990B /* Build configuration list for PBXNativeTarget "HearthTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5160A15C9222CBB5FD2F8550 /* Debug */,
+				ABD8BE854E3444BF73FC28DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9CF375E88AF72876117CFF06 /* Project object */;
+}

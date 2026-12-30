@@ -1,0 +1,18 @@
+# Xcode user data & derived build artifacts
+xcuserdata/
+DerivedData/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager / local build dirs
+.build/
+.swiftpm/
+
+# macOS metadata
+.DS_Store
+._*

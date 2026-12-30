@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — Hearth</title>
+  <meta name="description" content="Help, frequently asked questions, subscription management, and troubleshooting for Hearth." />
+  <style>
+    :root {
+      --paper: #faf6f0;
+      --card: #fffdf9;
+      --sand: #f2ebe0;
+      --ink: #231f1c;
+      --muted: #6b6056;
+      --terracotta: #c45b3c;
+      --sage: #5c7a63;
+      --hairline: #e6ddd0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1a1715;
+        --card: #24201d;
+        --sand: #2f2a26;
+        --ink: #f5efe6;
+        --muted: #aea295;
+        --terracotta: #da7354;
+        --sage: #7ea086;
+        --hairline: #38322c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      display: inline-block;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--terracotta); }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      margin: 36px 0 8px;
+    }
+    .lead {
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    .faq {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    .faq h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.15rem;
+      margin: 0 0 8px;
+    }
+    .faq p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .cta {
+      margin-top: 28px;
+      background: var(--sand);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .cta h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      margin: 0 0 8px;
+      font-size: 1.25rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: var(--terracotta);
+      color: #fffdf9;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    a { color: var(--terracotta); }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--hairline);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>Hearth</a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Support &amp; FAQ</h1>
+      <p class="lead">Quick answers for clipping recipes, scanning cookbooks, syncing with iCloud, and managing Hearth Pro.</p>
+
+      <article class="faq">
+        <h2>How do I restore my Hearth Pro subscription or cancel?</h2>
+        <p>
+          To restore on a new iPhone or iPad, open Hearth &rarr; <strong>Settings &rarr; Restore Purchases</strong>.
+          To cancel or change your plan, go to iOS <strong>Settings &rarr; your name (Apple Account) &rarr; Subscriptions &rarr; Hearth</strong>.
+          You can also tap <strong>Manage Subscription</strong> inside Hearth&rsquo;s Settings tab when subscribed.
+        </p>
+      </article>
+
+      <article class="faq">
+        <h2>How does iCloud Sync work?</h2>
+        <p>
+          Hearth automatically syncs your recipes, meal plans, and grocery lists across your devices using your private iCloud account.
+          Check <strong>Settings &rarr; Sync &amp; Data</strong> to verify that iCloud Sync shows <em>Active (Private iCloud)</em>.
+          If it shows <em>Local Only</em>, sign in to iCloud in iOS Settings and make sure iCloud Drive is enabled.
+        </p>
+      </article>
+
+      <article class="faq">
+        <h2>How do I clip recipes from Safari using the Share Sheet?</h2>
+        <p>
+          Open any recipe webpage in Safari, tap the <strong>Share</strong> button, and choose <strong>Hearth</strong>
+          (you may need to tap <em>More</em> the first time to add Hearth to your favorites).
+          Hearth queues the URL and opens straight to the importer so you can review ingredients and steps before saving.
+        </p>
+      </article>
+
+      <article class="faq">
+        <h2>Tips for scanning printed cookbooks &amp; recipe cards</h2>
+        <p>
+          Place the page flat in even lighting, avoid steep shadows across ingredient amounts, and crop tightly around the recipe.
+          Hearth processes every page on-device with Apple Vision OCR. If a site or camera scan leaves a minor typo,
+          everything is fully editable in the review sheet before you save.
+        </p>
+      </article>
+
+      <article class="faq">
+        <h2>How do I back up or move my recipes?</h2>
+        <p>
+          Open <strong>Settings &rarr; Export Cookbook Backup (JSON)</strong> to save a portable copy of your entire recipe vault.
+          You can re-import that file anytime with <strong>Import Cookbook Backup (JSON)</strong>.
+        </p>
+      </article>
+
+      <section class="cta">
+        <h2>Report a Bug or Request a Feature</h2>
+        <p>
+          Run into a recipe site that didn&rsquo;t clip cleanly or have an idea for Hearth? Open an issue on GitHub and include
+          the iOS version (plus the recipe URL if relevant).
+        </p>
+        <a class="btn" href="https://github.com/thetechjam/hearth-cookbook/issues">Open GitHub Issue</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Hearth Cookbook &middot;
+        <a href="index.html">Home</a> &middot;
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

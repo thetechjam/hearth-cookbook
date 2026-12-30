@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hearth</title>
+  <meta name="description" content="Hearth Privacy Policy: Data Not Collected. All recipes stay on-device or inside your private Apple iCloud account." />
+  <style>
+    :root {
+      --paper: #faf6f0;
+      --card: #fffdf9;
+      --sand: #f2ebe0;
+      --ink: #231f1c;
+      --muted: #6b6056;
+      --terracotta: #c45b3c;
+      --sage: #5c7a63;
+      --hairline: #e6ddd0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1a1715;
+        --card: #24201d;
+        --sand: #2f2a26;
+        --ink: #f5efe6;
+        --muted: #aea295;
+        --terracotta: #da7354;
+        --sage: #7ea086;
+        --hairline: #38322c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      display: inline-block;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--terracotta); }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      margin: 36px 0 8px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 24px;
+    }
+    .summary {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-left: 4px solid var(--sage);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      margin: 30px 0 10px;
+    }
+    p, li { color: var(--ink); }
+    ul { padding-left: 20px; }
+    a { color: var(--terracotta); }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--hairline);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>Hearth</a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective Date: December 30, 2026</p>
+
+      <div class="summary">
+        <strong>Short version: Data Not Collected.</strong> Hearth does not collect, track, sell, rent,
+        or share your personal information. There are no developer servers, no third-party analytics SDKs,
+        no advertising networks, and no user accounts required.
+      </div>
+
+      <h2>1. Data Storage &amp; Private iCloud Sync</h2>
+      <p>
+        Your recipes, ingredients, notes, photos, meal plans, and grocery lists are stored locally on your device
+        using Apple&rsquo;s SwiftData framework. If you are signed into iCloud on your device, Hearth optionally
+        syncs this data through your <strong>private Apple iCloud (CloudKit) database</strong>.
+        The developer cannot read or access your private iCloud container. Data stored in iCloud is governed by
+        <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s Privacy Policy</a>.
+      </p>
+
+      <h2>2. Camera, Photos &amp; On-Device Cookbook Scanning</h2>
+      <p>
+        When you scan a printed cookbook or select a photo from your library, Hearth processes the image
+        entirely on your device using Apple&rsquo;s built-in Vision and VisionKit frameworks. Scanned images
+        are never uploaded to any developer or third-party server.
+      </p>
+
+      <h2>3. Web Recipe Clipping</h2>
+      <p>
+        When you paste or share a web URL to import a recipe, your device fetches that webpage directly from the
+        website you requested. Hearth does not route URLs through a proxy server and does not log your browsing history.
+        Any request you make to a third-party website is subject to that website&rsquo;s own privacy policy.
+      </p>
+
+      <h2>4. Subscriptions &amp; Payments</h2>
+      <p>
+        Optional Hearth Pro subscriptions are processed exclusively by Apple through StoreKit 2 and your App Store
+        account. The developer never receives your name, billing address, payment card details, or Apple Account credentials.
+        You can manage or cancel your subscription anytime in iOS <strong>Settings &rarr; Apple Account &rarr; Subscriptions</strong>.
+      </p>
+
+      <h2>5. Notifications</h2>
+      <p>
+        If you start a cooking timer inside Cooking Mode and allow notifications, Hearth schedules local on-device
+        alerts solely to notify you when your timer finishes. No remote push tracking or marketing notifications are sent.
+      </p>
+
+      <h2>6. Data Deletion &amp; Portability</h2>
+      <p>
+        You stay in complete control of your data at all times:
+      </p>
+      <ul>
+        <li>Delete individual recipes, meal plan entries, or grocery items inside Hearth at any time.</li>
+        <li>Export a complete JSON backup of your cookbook anytime from <strong>Settings &rarr; Export Cookbook Backup (JSON)</strong>.</li>
+        <li>Remove synced data from iCloud via iOS <strong>Settings &rarr; Apple Account &rarr; iCloud</strong>, or uninstall the app to remove local data from your device.</li>
+      </ul>
+
+      <h2>7. Children&rsquo;s Privacy</h2>
+      <p>
+        Hearth does not knowingly collect personal information from anyone, including children under 13.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        If Hearth&rsquo;s privacy practices ever change (for example, if an optional cloud feature is added in a future version),
+        this page will be updated before those changes take effect.
+      </p>
+
+      <h2>9. Contact &amp; Support</h2>
+      <p>
+        Questions about this Privacy Policy or Hearth can be directed to our
+        <a href="support.html">Support Page</a> or submitted via
+        <a href="https://github.com/thetechjam/hearth-cookbook/issues">GitHub Issues</a>.
+      </p>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Hearth Cookbook &middot;
+        <a href="index.html">Home</a> &middot;
+        <a href="support.html">Support</a> &middot;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
